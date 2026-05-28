@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "ablation_pathology_only",
+  "notes": "Tables 2 and 3: genomics branch removed, pathology-only initialization",
+  "model": { "use_genomics": false }
+}

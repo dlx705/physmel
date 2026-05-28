@@ -1,0 +1,12 @@
+{
+  "extends": "main.json",
+  "name": "ablation_both_fms_free_node",
+  "notes": "Table 2: interaction-ratio baseline, hand-crafted features with a free Neural ODE",
+  "model": {
+    "path_encoder": "handcrafted",
+    "path_embed_dim": 32,
+    "gen_encoder": "handcrafted",
+    "gen_embed_dim": 32,
+    "dynamics": "neural_ode"
+  }
+}

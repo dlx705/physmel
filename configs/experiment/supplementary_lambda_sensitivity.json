@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "supplementary_lambda_sensitivity",
+  "notes": "Supplementary Table S4: physics weight raised to lambda_phys=1.0",
+  "train": { "lambda_phys": 1.0 }
+}

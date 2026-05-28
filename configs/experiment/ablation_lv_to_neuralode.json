@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "ablation_lv_to_neuralode",
+  "notes": "Table 2: Lotka-Volterra replaced by a free Neural ODE",
+  "model": { "dynamics": "neural_ode" }
+}

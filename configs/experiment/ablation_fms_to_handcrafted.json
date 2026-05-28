@@ -1,0 +1,11 @@
+{
+  "extends": "main.json",
+  "name": "ablation_fms_to_handcrafted",
+  "notes": "Table 2: both foundation models replaced by hand-crafted features",
+  "model": {
+    "path_encoder": "handcrafted",
+    "path_embed_dim": 32,
+    "gen_encoder": "handcrafted",
+    "gen_embed_dim": 32
+  }
+}

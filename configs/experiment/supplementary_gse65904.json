@@ -1,0 +1,7 @@
+{
+  "extends": "main.json",
+  "name": "supplementary_gse65904",
+  "notes": "Table 1: external validation, genomics-only cohort; OS C-index 0.665 +/- 0.034",
+  "model": { "use_pathology": false },
+  "data": { "cohort": "gse65904", "n_patients": 214 }
+}

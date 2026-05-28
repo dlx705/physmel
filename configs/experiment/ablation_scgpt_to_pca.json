@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "ablation_scgpt_to_pca",
+  "notes": "Table 2: scGPT genomics encoder replaced by PCA of gene expression",
+  "model": { "gen_encoder": "pca", "gen_embed_dim": 64 }
+}

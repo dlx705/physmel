@@ -1,0 +1,7 @@
+{
+  "extends": "main.json",
+  "name": "supplementary_gse19234",
+  "notes": "Table 1: exploratory external validation; OS C-index 0.641 +/- 0.048",
+  "model": { "use_pathology": false },
+  "data": { "cohort": "gse19234", "n_patients": 44 }
+}

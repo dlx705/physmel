@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "ablation_static_z0",
+  "notes": "Table 2: trajectory features removed, prediction from static z0 only",
+  "model": { "dynamics": "static", "use_trajectory": false }
+}

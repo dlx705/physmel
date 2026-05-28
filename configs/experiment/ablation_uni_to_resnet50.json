@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "ablation_uni_to_resnet50",
+  "notes": "Table 2: UNI pathology encoder replaced by ResNet50 features",
+  "model": { "path_encoder": "resnet50", "path_embed_dim": 2048 }
+}

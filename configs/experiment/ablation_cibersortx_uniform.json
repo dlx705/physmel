@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "ablation_cibersortx_uniform",
+  "notes": "Table 2: CIBERSORTx fractions replaced by uniform initialization",
+  "data": { "uniform_tme": true }
+}

@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "ablation_static_pooling",
+  "notes": "Table 2: all dynamics replaced by static pooling",
+  "model": { "dynamics": "pool", "use_trajectory": false }
+}

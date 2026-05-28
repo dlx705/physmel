@@ -1,0 +1,18 @@
+name: physmel
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy>=1.24
+  - pytorch=2.1
+  - pip:
+      - torchdiffeq>=0.2.3
+      - ruff>=0.4
+      - black>=24.3
+      - isort>=5.13
+      - mypy>=1.9
+      - pytest>=8.1
+      - pre-commit>=3.7
+      - -e .

@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "ablation_neuralode_matched",
+  "notes": "Table 2: capacity-matched Neural ODE control",
+  "model": { "dynamics": "neural_ode_matched" }
+}

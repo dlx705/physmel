@@ -1,0 +1,57 @@
+{
+  "name": "main",
+  "notes": "primary TCGA-SKCM result; OS C-index 0.743 +/- 0.024, MFS 0.721 +/- 0.028",
+  "output_dir": "runs",
+  "model": {
+    "latent_dim": 128,
+    "path_embed_dim": 768,
+    "path_slide_dim": 256,
+    "gen_embed_dim": 512,
+    "attn_hidden": 128,
+    "residual_hidden": 64,
+    "cox_hidden": 64,
+    "n_traj_features": 7,
+    "path_encoder": "uni",
+    "gen_encoder": "scgpt",
+    "dynamics": "physics",
+    "use_pathology": true,
+    "use_genomics": true,
+    "use_residual": true,
+    "use_tme_anchor": true,
+    "use_trajectory": true,
+    "t_max": 365.0,
+    "n_eval_points": 100,
+    "solver": "dopri5",
+    "rtol": 1e-4,
+    "atol": 1e-5,
+    "c_min": 0.0,
+    "c_max": 2.0
+  },
+  "data": {
+    "cohort": "tcga_skcm",
+    "n_patients": 470,
+    "n_patches": 48,
+    "n_genes": 2000,
+    "n_factors": 12,
+    "val_fraction": 0.2
+  },
+  "train": {
+    "epochs": 200,
+    "warmup_epochs": 10,
+    "batch_size": 32,
+    "grad_accum": 1,
+    "lr": 1e-4,
+    "weight_decay": 1e-5,
+    "lambda_phys": 0.1,
+    "lambda_reg": 0.01,
+    "seeds": [42, 123, 456, 789, 1024],
+    "target": "os",
+    "device": "auto"
+  },
+  "eval": {
+    "horizons_days": [365.0, 1095.0, 1825.0],
+    "n_bootstrap": 1000,
+    "n_permutations": 10000,
+    "t_thresh_percentile": 75.0
+  }
+}

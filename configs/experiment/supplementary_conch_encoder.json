@@ -1,0 +1,6 @@
+{
+  "extends": "main.json",
+  "name": "supplementary_conch_encoder",
+  "notes": "Supplementary Table S1: CONCH pathology encoder robustness check",
+  "model": { "path_encoder": "conch" }
+}
